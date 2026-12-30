@@ -8,7 +8,7 @@
   왼쪽 Dynamic Assets 에서 영상을 고르면 → 가운데 미리보기(재생·타임라인·자르기) → 오른쪽에서 문구 편집 → Download MP4.
 - **방식:** AE 로 **문구 없는 영상(plate)** 을 렌더해 두고, 문구는 브라우저 캔버스로 원본 시간·자리·효과대로 그린다.
   내보내기는 브라우저가 문구 PNG(효과 구간은 프레임마다)를 만들고 서버 ffmpeg 가 얹는다 (`lib/videoRender.ts`).
-- **배포:** GitHub `contentfactoryhsad-blip/memberdays` (main) → Railway 자동 배포 → `lg-md-builder.lge-d2c.com`
+- **배포:** GitHub `hsad-axcc2/memberdays` (main) → Railway 자동 배포 → `lg-md-builder.lge-d2c.com`
   (DNS: Namecheap, `lge-d2c.com` 의 CNAME). 커밋·푸시하면 끝. 처음 연결 때 502 가 났었음 — 지금 상태는 확인 필요.
 - **사용자:** 한국어로 설명. 원본과 "정확히 비교"해서 맞추는 걸 중요하게 봄. 작업 끝나면 커밋·푸시까지.
 

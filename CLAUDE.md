@@ -38,7 +38,8 @@
 
 ## 1. 수정은 memberdays 에만
 
-- **수정·커밋·push·PR 은 `contentfactoryhsad-blip/memberdays` 에만 한다.**
+- **수정·커밋·push·PR 은 `hsad-axcc2/memberdays` 에만 한다.**
+  (12-30 저장소가 `contentfactoryhsad-blip` 에서 `hsad-axcc2` 로 옮겨졌다. 예전 주소도 새 주소로 넘어가지만 새 주소를 쓴다.)
 - 다른 저장소는 모두 **참고용(읽기 전용)** 이다. 코드를 읽고 가져다 쓰는 것은 괜찮지만,
   그 저장소에는 파일 수정·커밋·브랜치 생성·push·PR·이슈 작성을 하지 않는다.
 - 참고 저장소의 코드를 가져올 때는 memberdays 안에 복사해서 맞게 고친다. 참고 저장소 쪽은 그대로 둔다.
@@ -51,10 +52,10 @@
 
 | 사용자가 부르는 말 | 저장소 | 공개 여부 |
 |---|---|---|
-| 트레이드인, 트레이드인업 | `contentfactoryhsad-blip/trade-in-up-builder` | 공개 |
-| 크리스마스, 크리스마스 빌더 | `contentfactoryhsad-blip/christmas-builder` | 공개 |
-| 블프, BF, 블랙프라이데이 | `contentfactoryhsad-blip/lg-bf-builder` | 공개 |
-| 빌더 허브, 허브 | `contentfactoryhsad-blip/builder-hub` | 공개 |
+| 트레이드인, 트레이드인업 | `hsad-axcc2/trade-in-up-builder` | 공개 |
+| 크리스마스, 크리스마스 빌더 | `hsad-axcc2/christmas-builder` | 공개 |
+| 블프, BF, 블랙프라이데이 | `hsad-axcc2/lg-bf-builder` | 공개 |
+| 빌더 허브, 허브 | `hsad-axcc2/builder-hub` | 공개 |
 | 배너 스튜디오 | `contentfactoryhsad-blip/lge-d2c-banner-studio-v2` | 비공개 |
 
 - 표에 없는 이름이면 계정의 저장소 목록에서 찾고, 비슷한 이름이 여러 개면 사용자에게 어느 것인지 묻는다.
@@ -84,7 +85,7 @@ git diff --name-only $(git merge-base HEAD origin/main) origin/main
 git diff --name-only $(git merge-base HEAD origin/main) HEAD
 # 4) 다른 세션의 작업 브랜치와 열린 PR
 git branch -r --sort=-committerdate | head
-gh api 'repos/contentfactoryhsad-blip/memberdays/pulls?state=open' --jq '.[] | "#\(.number) \(.head.ref) \(.title) | \(.body // "" | split("\n")[0])"'
+gh api 'repos/hsad-axcc2/memberdays/pulls?state=open' --jq '.[] | "#\(.number) \(.head.ref) \(.title) | \(.body // "" | split("\n")[0])"'
 ```
 
 판단 기준:
